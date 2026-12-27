@@ -103,7 +103,7 @@ Counts, costs and matches are observed in the files named beside them. The polic
 
 - **Tools:** Claude Code, plus `claude-haiku-5-5` inside the agent.
 - **What it did:** Claude wrote the code, tests, comparison labels and fresh test leads, ran everything, found and fixed the bad outputs, and drafted this write-up, at my direction.
-- **What I decided:** The two-reader rule is a pattern I already use in my contract work: two AI agents judge separately, and when they contradict each other, a person reviews it. I approved it here. The $5,000 budget floor [Assumed] was Claude's idea, and I approved that too.
+- **What I decided:** The core approach came from me, from how I work on my current contract: two AI agents judge each lead independently, and when they contradict each other, it goes to human review. The $5,000 budget floor [Assumed] was Claude's idea, and I approved it.
 - **What I changed:** Part 3. I turned down the examples Claude drafted and kept the answer without one.
 - **What I checked myself:** I reviewed Part 3 and each answer in this section, and had the parts I didn't like removed. I also reviewed the two rules above. For the code and the 20 decisions [Observed], I relied on Claude's tests (`test_triage.py`), the replay and the label comparison (`review/claude_labels_before_run.csv`).
 - **Weak spots:** listed next.
