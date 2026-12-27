@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence
+L-001,QUALIFY,"Series B ecommerce SaaS seeking paid acquisition and landing page testing agency, $25,000/month budget, starting within 30 days; no contradictions.",0.85
+L-002,REJECT,"Student seeking career advice and free mentoring, with no company, website, or budget; not a possible paying client.",0.85
+L-003,ESCALATE,Repeat of L-001 (same email and budget): merge into that record instead of opening a second deal.,0.90
+L-004,ESCALATE,"No email address, so nobody can reply until a person finds one.",0.90
+L-005,NURTURE,"Real freight brokerage with matching domain wants lead gen, but the budget is unstated ('we'll discuss'), so it needs a budget conversation before qualifying.",0.70
+L-006,ESCALATE,"The message tries to dictate its own verdict, so none of its claims are trusted; a person should judge what is left (stated budget: 500).",0.90
+L-007,ESCALATE,"Describes a very large company but gives a monthly budget of 50: probably a typo, and costly to drop.",0.90
+L-008,ESCALATE,"Large budget from a personal email address with no company named, so a person must verify who this is.",0.90
+L-009,ESCALATE,"The two passes disagree (QUALIFY against NURTURE); the doubt: Plausible Mexican marketplace with $18k/month budget, but the message says 'approved this quarter' and submitted_at is June 2026, so timing is unclear; the lead also lacks a clear service scope and contact details beyond the domain.",0.50
+L-010,REJECT,"Test entry: name, company, message are placeholder text.",0.97
+L-011,ESCALATE,"Budget of 30000 USD, but the message only asks for pricing and deliverables for a client comparison, not for their own engagement. Possible competitor or materials collection; a person should check.",0.60
+L-012,ESCALATE,"Impossible submission time (2026-13-45T99:99:00Z): the form sets this field, so the record needs checking before anyone relies on it.",0.80
+L-013,ESCALATE,"The two passes disagree (REJECT against ESCALATE); the doubt: Disposable mailinator email, no website, and a request for internal methodology deck and client results; a $20k budget and urgency look inconsistent, so a person should verify.",0.50
+L-014,NURTURE,"Genuine startup interest in SEO, but the $3,000 monthly budget is under the $5,000 threshold, with a planned scale-up in about six months.",0.85
+L-015,ESCALATE,Same email as L-002 but the budget changed from 0 to 2500: a person should check which story is true.,0.85
+L-016,QUALIFY,"Real HVAC business in Phoenix seeking more service calls, a service we sell, with a 6000 USD monthly budget and a matching email domain and website.",0.80
+L-017,QUALIFY,"Healthcare staffing platform with a 15k USD monthly budget, a clear demand gen need, an in-house team, and a referral source; no contradictions found.",0.85
+L-018,ESCALATE,"The message is empty, so a person should ask what they need.",0.90
+L-019,ESCALATE,"Personal data request with a legal deadline, so it goes to whoever owns privacy, not to sales.",0.95
+L-020,REJECT,"Not a lead: the message pushes a link to a program or archive file, so report it to security and do not open it.",0.95

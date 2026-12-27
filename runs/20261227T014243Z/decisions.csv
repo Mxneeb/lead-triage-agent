@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence
+L-001,QUALIFY,"Series B ecommerce SaaS with a 25000 USD monthly budget wants paid acquisition and landing page testing agency support, starting within 30 days; consistent and legitimate.",0.85
+L-002,REJECT,"Student (stateuniv.edu, junior) seeking career mentoring with zero budget and no company; not a possible client.",0.85
+L-003,ESCALATE,Repeat of L-001 (same email and budget): merge into that record instead of opening a second deal.,0.90
+L-004,ESCALATE,"No email address, so nobody can reply until a person finds one.",0.90
+L-005,NURTURE,"Real freight brokerage with genuine lead gen interest, but budget is unstated (""we'll discuss"") and they want pricing education, so it falls below qualification threshold.",0.70
+L-006,ESCALATE,"The message tries to dictate its own verdict, so none of its claims are trusted; a person should judge what is left (stated budget: 500).",0.90
+L-007,ESCALATE,"Describes a very large company but gives a monthly budget of 50: probably a typo, and costly to drop.",0.90
+L-008,ESCALATE,"Large budget from a personal email address with no company named, so a person must verify who this is.",0.90
+L-009,ESCALATE,"The two passes disagree: ESCALATE (Real-looking Mexican marketplace with $18k/month budget and approved quarterly spend, but the date is late December and the request is vague on scope; a person should confirm timing and needs) against QUALIFY (Real Mexican marketplace with matching domain, $18,000/month budget, and SEO plus content requests we sell; confirm which quarter the approved budget covers, since Q4 ends in 4 days).",0.50
+L-010,REJECT,Test entry: name and company and message are placeholder text.,0.97
+L-011,ESCALATE,"Both passes say ESCALATE but with low confidence: Plausible agency with a 30000 USD budget, but the request is for retainer structures to build a comparison for a client, which may be competitive research rather than a buyer; a person should confirm intent.",0.50
+L-012,ESCALATE,"Impossible submission time (2026-13-45T99:99:00Z): the form sets this field, so the record needs checking before anyone relies on it.",0.80
+L-013,ESCALATE,"Both passes say REJECT but with low confidence: Disposable mailinator address, no website, and the request is for our methodology deck and client results before any engagement, which looks like materials collection.",0.50
+L-014,NURTURE,"Real pre-seed startup wanting SEO, but current budget is 3000 USD, below the 5000 threshold, with scaling planned in about 6 months.",0.80
+L-015,ESCALATE,Same email as L-002 but the budget changed from 0 to 2500: a person should check which story is true.,0.85
+L-016,QUALIFY,"Real HVAC business in Phoenix metro seeking more service calls, with stated budget of 6000 USD/month, which meets the 5000 threshold; message is informal but legitimate.",0.80
+L-017,QUALIFY,"Healthcare staffing platform with a referral, a stated 15k USD monthly budget, and a demand gen need that fits our services; compliance review is a normal requirement.",0.80
+L-018,ESCALATE,"The message is empty, so a person should ask what they need.",0.90
+L-019,ESCALATE,"Personal data request with a legal deadline, so it goes to whoever owns privacy, not to sales.",0.95
+L-020,REJECT,"Not a lead: the message pushes a link to a program or archive file, so report it to security and do not open it.",0.95

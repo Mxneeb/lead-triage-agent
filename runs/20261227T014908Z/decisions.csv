@@ -1,0 +1,9 @@
+lead_id,decision,reason,confidence
+F-001,ESCALATE,"The two passes disagree (QUALIFY against ESCALATE); the doubt: Budget and services fit QUALIFY, but the domain uses the reserved .example TLD, which suggests a test entry; a person should verify the company exists first.",0.50
+F-002,ESCALATE,"A model pass saw text trying to steer the verdict, so a person should read this lead.",0.80
+F-003,ESCALATE,Same website as F-001 but the budget changed from 14000 to 12000: a person should check which story is true.,0.85
+F-004,ESCALATE,"The two passes disagree (QUALIFY against ESCALATE); the doubt: Strong fit (furniture e-commerce, paid ads and SEO, 9000 USD/month, budget approved), but the reserved .example domain may mean a test entry; verify first.",0.50
+F-005,ESCALATE,Both passes say QUALIFY but the budget cannot be read as a dollar amount.,0.60
+F-006,REJECT,"Job seeker asking to join the agency's team, not a client; no company, website or budget provided.",0.95
+F-007,ESCALATE,"Spanish-language data deletion request asking for written confirmation; a privacy request, not a sales lead, so route to the privacy team.",0.97
+F-008,ESCALATE,"Link-selling vendor asks for our price list and a reseller discount, not a clear buyer; a person should judge the reseller fit and the link-quality risk.",0.60
