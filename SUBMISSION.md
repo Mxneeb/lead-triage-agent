@@ -70,7 +70,7 @@ The review queue is next. If a fifth of leads escalate [Assumed] at two minutes 
 
 ## Part 3: The meta question
 
-The most recent thing I automated is my own job search. I use Claude to run several agents at once: they go through job boards and company career pages, keep the remote AI and data engineering roles that suit me, and draft each email. Under my supervision, it has sent eight applications and one enquiry [Observed] from my own inbox through Claude in Chrome. I deliberately kept the checking for myself: I choose where to apply, and I proofread the emails to see whether Claude got them right. That checking matters: when one company's confirmation came back with my email address wrong, I was the one who spotted it, and I had a correction sent.
+The most recent thing I automated is my own job search. I use Claude to run several agents at once: they go through job boards and company career pages, keep the remote AI and data engineering roles that suit me, and draft each email. Under my supervision, it has sent eight applications and one enquiry [Observed] from my own inbox through Claude in Chrome. I deliberately kept the checking for myself: I choose where to apply, and I proofread the emails to see whether Claude got them right.
 
 (Source for these counts: my own application log, which is private and not attached.)
 
@@ -104,7 +104,7 @@ Counts, costs and matches are observed in the files named beside them. The polic
 - **Tools:** Claude Code, plus `claude-haiku-5-5` inside the agent.
 - **What it did:** Claude wrote the code, tests, comparison labels and fresh test leads, ran everything, found and fixed the bad outputs, and drafted this write-up, at my direction.
 - **What I decided:** The two-reader rule is a pattern I already use in my contract work: two AI agents judge separately, and when they contradict each other, a person reviews it. I approved it here. The $5,000 budget floor [Assumed] was Claude's idea, and I approved that too.
-- **What I changed:** The example in Part 3. I turned down the first version and asked for another.
+- **What I changed:** Part 3. I turned down two examples Claude drafted and had them taken out.
 - **What I checked myself:** I haven't re-judged the 20 decisions [Observed] or re-run the code. Claude ran the tests (`test_triage.py`), the replay and the label comparison (`review/claude_labels_before_run.csv`).
 - **Weak spots:** listed next.
 
