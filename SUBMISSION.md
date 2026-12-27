@@ -105,7 +105,7 @@ Counts, costs and matches are observed in the files named beside them. The polic
 - **What it did:** Claude wrote the code, tests, comparison labels and fresh test leads, ran everything, found and fixed the bad outputs, and drafted this write-up, at my direction.
 - **What I decided:** To take on this challenge, to publish it under my own name, and what Part 3 says about me. I left the budget floor and the escalation rules as Claude set them.
 - **What I changed:** The example in Part 3. I turned down the first version and asked for another.
-- **What I checked myself:** I haven't re-judged the 20 decisions [Observed] or re-run the code. Claude ran the tests, the replay and the label comparison.
+- **What I checked myself:** I haven't re-judged the 20 decisions [Observed] or re-run the code. Claude ran the tests (`test_triage.py`), the replay and the label comparison (`review/claude_labels_before_run.csv`).
 - **Weak spots:** listed next.
 
 ## What breaks it
